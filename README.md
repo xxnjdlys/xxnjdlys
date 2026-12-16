@@ -8,7 +8,7 @@
 
 ## 📌 最近更新的仓库
 
-- [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2026-12-15
+- [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2026-12-16
 - [**wechatpay-skills**](https://github.com/xxnjdlys/wechatpay-skills) — 微信支付Skills · 2026-11-19
 - [**yt-dlp**](https://github.com/xxnjdlys/yt-dlp) — A feature-rich command-line audio/video downloader · 2026-10-10
 - [**electron**](https://github.com/xxnjdlys/electron) — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS · 2026-09-11
@@ -24,11 +24,11 @@
 
 ## ⭐ 最近 Star
 
+- ⭐ [**garinasset/leak-check**](https://github.com/garinasset/leak-check) — 厘查 API © 嘉林数据 · 2026-12-16
+- ⭐ [**blender/blender**](https://github.com/blender/blender) — Official mirror of Blender · 2026-12-16
 - ⭐ [**gnipbao/OpenHer**](https://github.com/gnipbao/OpenHer) — 2026-12-15
 - ⭐ [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative… · 2026-12-15
 - ⭐ [**ACE-Music/ACE-Music-V1-Flash**](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster t… · 2026-12-15
-- ⭐ [**greensock/GSAP**](https://github.com/greensock/GSAP) — GSAP (GreenSock Animation Platform): high-performance JavaScript animation for … · 2026-12-15
-- ⭐ [**heshengtao/super-agent-party**](https://github.com/heshengtao/super-agent-party) — ⭐ All-in-one AI companion! Super Agent Party = Self hosted neuro sama + opencla… · 2026-11-25
 
 ## 🔀 最近 Pull Request
 
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-16 01:58:33 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-16 16:47:18 UTC
 </p>
