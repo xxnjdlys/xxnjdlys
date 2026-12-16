@@ -8,7 +8,7 @@
 
 ## 📌 最近更新的仓库
 
-- [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2026-12-14
+- [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2026-12-15
 - [**wechatpay-skills**](https://github.com/xxnjdlys/wechatpay-skills) — 微信支付Skills · 2026-11-19
 - [**yt-dlp**](https://github.com/xxnjdlys/yt-dlp) — A feature-rich command-line audio/video downloader · 2026-10-10
 - [**electron**](https://github.com/xxnjdlys/electron) — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS · 2026-09-11
@@ -24,11 +24,11 @@
 
 ## ⭐ 最近 Star
 
+- ⭐ [**gnipbao/OpenHer**](https://github.com/gnipbao/OpenHer) — 2026-12-15
+- ⭐ [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative… · 2026-12-15
+- ⭐ [**ACE-Music/ACE-Music-V1-Flash**](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster t… · 2026-12-15
+- ⭐ [**greensock/GSAP**](https://github.com/greensock/GSAP) — GSAP (GreenSock Animation Platform): high-performance JavaScript animation for … · 2026-12-15
 - ⭐ [**heshengtao/super-agent-party**](https://github.com/heshengtao/super-agent-party) — ⭐ All-in-one AI companion! Super Agent Party = Self hosted neuro sama + opencla… · 2026-11-25
-- ⭐ [**youhunwl/TVAPP**](https://github.com/youhunwl/TVAPP) — 收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性… · 2026-11-13
-- ⭐ [**laoma528/awesome-zhuiju-free**](https://github.com/laoma528/awesome-zhuiju-free) — 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IP… · 2026-11-13
-- ⭐ [**qist/tvbox**](https://github.com/qist/tvbox) — OK影视、tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。 · 2026-11-13
-- ⭐ [**yt-dlp/yt-dlp**](https://github.com/yt-dlp/yt-dlp) — A feature-rich command-line audio/video downloader · 2026-10-16
 
 ## 🔀 最近 Pull Request
 
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-15 00:47:45 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-16 01:58:33 UTC
 </p>
