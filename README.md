@@ -24,11 +24,11 @@
 
 ## ⭐ 最近 Star
 
+- ⭐ [**Fission-AI/OpenSpec**](https://github.com/Fission-AI/OpenSpec) — Spec-driven development (SDD) for AI coding assistants. · 2026-12-18
 - ⭐ [**garinasset/leak-check**](https://github.com/garinasset/leak-check) — 厘查 API © 嘉林数据 · 2026-12-16
 - ⭐ [**blender/blender**](https://github.com/blender/blender) — Official mirror of Blender · 2026-12-16
 - ⭐ [**gnipbao/OpenHer**](https://github.com/gnipbao/OpenHer) — 2026-12-15
 - ⭐ [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative… · 2026-12-15
-- ⭐ [**ACE-Music/ACE-Music-V1-Flash**](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster t… · 2026-12-15
 
 ## 🔀 最近 Pull Request
 
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-18 12:06:20 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-18 21:39:40 UTC
 </p>
