@@ -24,11 +24,11 @@
 
 ## ⭐ 最近 Star
 
+- ⭐ [**open-speaker-llm/xiaomi_ai_llm**](https://github.com/open-speaker-llm/xiaomi_ai_llm) — 让旧款小爱音箱直连 DeepSeek 等大模型，家电仍由小爱原生控制，支持免唤醒追问。Hack a Xiaomi AI speaker to talk to … · 2026-12-19
 - ⭐ [**Fission-AI/OpenSpec**](https://github.com/Fission-AI/OpenSpec) — Spec-driven development (SDD) for AI coding assistants. · 2026-12-18
 - ⭐ [**garinasset/leak-check**](https://github.com/garinasset/leak-check) — 厘查 API © 嘉林数据 · 2026-12-16
 - ⭐ [**blender/blender**](https://github.com/blender/blender) — Official mirror of Blender · 2026-12-16
 - ⭐ [**gnipbao/OpenHer**](https://github.com/gnipbao/OpenHer) — 2026-12-15
-- ⭐ [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative… · 2026-12-15
 
 ## 🔀 最近 Pull Request
 
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-19 11:35:43 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-19 16:37:49 UTC
 </p>
