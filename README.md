@@ -8,7 +8,7 @@
 
 ## 📌 最近更新的仓库
 
-- [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2026-12-23
+- [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2026-12-24
 - [**wechatpay-skills**](https://github.com/xxnjdlys/wechatpay-skills) — 微信支付Skills · 2026-11-19
 - [**yt-dlp**](https://github.com/xxnjdlys/yt-dlp) — A feature-rich command-line audio/video downloader · 2026-10-10
 - [**electron**](https://github.com/xxnjdlys/electron) — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS · 2026-09-11
@@ -24,11 +24,11 @@
 
 ## ⭐ 最近 Star
 
+- ⭐ [**remotion-dev/remotion**](https://github.com/remotion-dev/remotion) — 🎥 Make videos programmatically with React · 2026-12-24
 - ⭐ [**ddalcu/mlx-serve**](https://github.com/ddalcu/mlx-serve) — Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatibl… · 2026-12-24
 - ⭐ [**open-speaker-llm/xiaomi_ai_llm**](https://github.com/open-speaker-llm/xiaomi_ai_llm) — 让旧款小爱音箱直连 DeepSeek 等大模型，家电仍由小爱原生控制，支持免唤醒追问。Hack a Xiaomi AI speaker to talk to … · 2026-12-19
 - ⭐ [**Fission-AI/OpenSpec**](https://github.com/Fission-AI/OpenSpec) — Spec-driven development (SDD) for AI coding assistants. · 2026-12-18
 - ⭐ [**garinasset/leak-check**](https://github.com/garinasset/leak-check) — 厘查 API © 嘉林数据 · 2026-12-16
-- ⭐ [**blender/blender**](https://github.com/blender/blender) — Official mirror of Blender · 2026-12-16
 
 ## 🔀 最近 Pull Request
 
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-24 05:10:03 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-24 13:23:37 UTC
 </p>
