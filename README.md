@@ -24,11 +24,11 @@
 
 ## ⭐ 最近 Star
 
+- ⭐ [**ddalcu/mlx-serve**](https://github.com/ddalcu/mlx-serve) — Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatibl… · 2026-12-24
 - ⭐ [**open-speaker-llm/xiaomi_ai_llm**](https://github.com/open-speaker-llm/xiaomi_ai_llm) — 让旧款小爱音箱直连 DeepSeek 等大模型，家电仍由小爱原生控制，支持免唤醒追问。Hack a Xiaomi AI speaker to talk to … · 2026-12-19
 - ⭐ [**Fission-AI/OpenSpec**](https://github.com/Fission-AI/OpenSpec) — Spec-driven development (SDD) for AI coding assistants. · 2026-12-18
 - ⭐ [**garinasset/leak-check**](https://github.com/garinasset/leak-check) — 厘查 API © 嘉林数据 · 2026-12-16
 - ⭐ [**blender/blender**](https://github.com/blender/blender) — Official mirror of Blender · 2026-12-16
-- ⭐ [**gnipbao/OpenHer**](https://github.com/gnipbao/OpenHer) — 2026-12-15
 
 ## 🔀 最近 Pull Request
 
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-23 22:38:04 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-24 05:10:03 UTC
 </p>
