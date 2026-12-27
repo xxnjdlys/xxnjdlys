@@ -8,15 +8,15 @@
 
 ## 📌 最近更新的仓库
 
+- [**BugPilot**](https://github.com/xxnjdlys/BugPilot) — A local-first bug desk for all your Git repos: AI-assisted triage, sandboxed fi… · Python · 2026-12-27
 - [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2026-12-27
-- [**BugPilot**](https://github.com/xxnjdlys/BugPilot) — A local-first bug desk for all your Git repos: AI-assisted triage, sandboxed fi… · Python · 2026-12-25
 - [**wechatpay-skills**](https://github.com/xxnjdlys/wechatpay-skills) — 微信支付Skills · 2026-11-19
 - [**yt-dlp**](https://github.com/xxnjdlys/yt-dlp) — A feature-rich command-line audio/video downloader · 2026-10-10
 - [**electron**](https://github.com/xxnjdlys/electron) — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS · 2026-09-11
 
 ## 📝 最近提交
 
-- [`851086e`](https://github.com/xxnjdlys/BugPilot/commit/851086e2169ae37b54ffa9c4437f0737733ca7ee) 初始化项目 — `xxnjdlys/BugPilot` · 2026-12-25
+- [`e9b4368`](https://github.com/xxnjdlys/BugPilot/commit/e9b43681faf0f59ff271239469da4887a6599713) 初始化项目 — `xxnjdlys/BugPilot` · 2026-12-27
 - [`d8246cc`](https://github.com/xxnjdlys/codex-usage/commit/d8246cc1d3b758fb58b63256b7ff4a31a8b3db32) Merge pull request #1 from xxnjdlys/agent/wear-usage-icons — `xxnjdlys/codex-usage` · 2026-07-23
 - [`b7c3888`](https://github.com/xxnjdlys/codex-usage/commit/b7c3888054fa6a3ff7f7c3868697df2fba7978cf) fix: correct wear usage states and app icons — `xxnjdlys/codex-usage` · 2026-07-23
 - [`8a68add`](https://github.com/xxnjdlys/xxnjdlys/commit/8a68add6356e47fcaf9cc63f4d33aff0fdbe5264) feat: 用 GitHub Actions 自动更新 profile README — `xxnjdlys/xxnjdlys` · 2026-07-13
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-27 12:46:08 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2026-12-27 21:55:46 UTC
 </p>
