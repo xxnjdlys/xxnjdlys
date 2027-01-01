@@ -8,8 +8,8 @@
 
 ## 📌 最近更新的仓库
 
+- [**BugPilot**](https://github.com/xxnjdlys/BugPilot) — A local-first bug desk for all your Git repos: AI-assisted triage, sandboxed fi… · Python · 2027-01-01
 - [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2027-01-01
-- [**BugPilot**](https://github.com/xxnjdlys/BugPilot) — A local-first bug desk for all your Git repos: AI-assisted triage, sandboxed fi… · Python · 2026-12-30
 - [**wechatpay-skills**](https://github.com/xxnjdlys/wechatpay-skills) — 微信支付Skills · 2026-11-19
 - [**yt-dlp**](https://github.com/xxnjdlys/yt-dlp) — A feature-rich command-line audio/video downloader · 2026-10-10
 - [**electron**](https://github.com/xxnjdlys/electron) — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS · 2026-09-11
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2027-01-01 14:37:35 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2027-01-01 23:18:34 UTC
 </p>
