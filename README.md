@@ -9,18 +9,18 @@
 ## 📌 最近更新的仓库
 
 - [**BugPilot**](https://github.com/xxnjdlys/BugPilot) — A local-first bug desk for all your Git repos: AI-assisted triage, sandboxed fi… · Python · 2027-01-02
-- [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2027-01-01
+- [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2027-01-02
 - [**wechatpay-skills**](https://github.com/xxnjdlys/wechatpay-skills) — 微信支付Skills · 2026-11-19
 - [**yt-dlp**](https://github.com/xxnjdlys/yt-dlp) — A feature-rich command-line audio/video downloader · 2026-10-10
 - [**electron**](https://github.com/xxnjdlys/electron) — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS · 2026-09-11
 
 ## 📝 最近提交
 
+- [`54ba51b`](https://github.com/xxnjdlys/BugPilot/commit/54ba51b41103f0363888be7737625f6a15596e1f) fix: 为 macOS Actions 上耗时较长的三个测试模块留足运行时间 — `xxnjdlys/BugPilot` · 2027-01-02
+- [`1a7c6e1`](https://github.com/xxnjdlys/BugPilot/commit/1a7c6e1d4aa53b1cbb373b70a95482e0cfd29fa3) test: 将 Linux 安装升级、项目接入和依赖预取纳入 CI — `xxnjdlys/BugPilot` · 2027-01-02
 - [`2dec1c6`](https://github.com/xxnjdlys/BugPilot/commit/2dec1c666023539a0bb6904fb62eff4dfa4bc86f) fix: 隔离 macOS CI 的工具链、网络与服务测试环境 — `xxnjdlys/BugPilot` · 2027-01-02
 - [`1026966`](https://github.com/xxnjdlys/BugPilot/commit/10269660504f8189a6da8e5ba812a5fa73cb9c78) feat: 支持 Linux 宿主安装、项目接入与隔离依赖预取 — `xxnjdlys/BugPilot` · 2027-01-02
 - [`ce45236`](https://github.com/xxnjdlys/BugPilot/commit/ce452363f7297285ef4e62124c37fb55d3df0a43) fix: 移除问题列表常驻的 Agent 自验横幅 — `xxnjdlys/BugPilot` · 2027-01-02
-- [`92f9485`](https://github.com/xxnjdlys/BugPilot/commit/92f94859cb044b3ed04aa94c17a9c3964d679597) feat: 为 clean 命令增加 Plan-and-Apply 两阶段进度与优雅中断 — `xxnjdlys/BugPilot` · 2027-01-01
-- [`bcf0aa4`](https://github.com/xxnjdlys/BugPilot/commit/bcf0aa4ddbf45f45891a24aecb2b24ed9fe09127) fix: 支持打包 Vite 清单引用的 WebP 头像 — `xxnjdlys/BugPilot` · 2027-01-01
 
 ## ⭐ 最近 Star
 
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2027-01-02 05:07:56 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2027-01-02 13:09:41 UTC
 </p>
