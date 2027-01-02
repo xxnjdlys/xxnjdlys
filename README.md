@@ -8,7 +8,7 @@
 
 ## 📌 最近更新的仓库
 
-- [**BugPilot**](https://github.com/xxnjdlys/BugPilot) — A local-first bug desk for all your Git repos: AI-assisted triage, sandboxed fi… · Python · 2027-01-01
+- [**BugPilot**](https://github.com/xxnjdlys/BugPilot) — A local-first bug desk for all your Git repos: AI-assisted triage, sandboxed fi… · Python · 2027-01-02
 - [**xxnjdlys**](https://github.com/xxnjdlys/xxnjdlys) — Python · 2027-01-01
 - [**wechatpay-skills**](https://github.com/xxnjdlys/wechatpay-skills) — 微信支付Skills · 2026-11-19
 - [**yt-dlp**](https://github.com/xxnjdlys/yt-dlp) — A feature-rich command-line audio/video downloader · 2026-10-10
@@ -16,11 +16,11 @@
 
 ## 📝 最近提交
 
-- [`e9b4368`](https://github.com/xxnjdlys/BugPilot/commit/e9b43681faf0f59ff271239469da4887a6599713) 初始化项目 — `xxnjdlys/BugPilot` · 2026-12-27
-- [`d8246cc`](https://github.com/xxnjdlys/codex-usage/commit/d8246cc1d3b758fb58b63256b7ff4a31a8b3db32) Merge pull request #1 from xxnjdlys/agent/wear-usage-icons — `xxnjdlys/codex-usage` · 2026-07-23
-- [`b7c3888`](https://github.com/xxnjdlys/codex-usage/commit/b7c3888054fa6a3ff7f7c3868697df2fba7978cf) fix: correct wear usage states and app icons — `xxnjdlys/codex-usage` · 2026-07-23
-- [`8a68add`](https://github.com/xxnjdlys/xxnjdlys/commit/8a68add6356e47fcaf9cc63f4d33aff0fdbe5264) feat: 用 GitHub Actions 自动更新 profile README — `xxnjdlys/xxnjdlys` · 2026-07-13
-- [`7d4245a`](https://github.com/xxnjdlys/xxnjdlys/commit/7d4245a0f40571b13797b239470a4663a15a2f9a) Initial commit — `xxnjdlys/xxnjdlys` · 2026-07-13
+- [`2dec1c6`](https://github.com/xxnjdlys/BugPilot/commit/2dec1c666023539a0bb6904fb62eff4dfa4bc86f) fix: 隔离 macOS CI 的工具链、网络与服务测试环境 — `xxnjdlys/BugPilot` · 2027-01-02
+- [`1026966`](https://github.com/xxnjdlys/BugPilot/commit/10269660504f8189a6da8e5ba812a5fa73cb9c78) feat: 支持 Linux 宿主安装、项目接入与隔离依赖预取 — `xxnjdlys/BugPilot` · 2027-01-02
+- [`ce45236`](https://github.com/xxnjdlys/BugPilot/commit/ce452363f7297285ef4e62124c37fb55d3df0a43) fix: 移除问题列表常驻的 Agent 自验横幅 — `xxnjdlys/BugPilot` · 2027-01-02
+- [`92f9485`](https://github.com/xxnjdlys/BugPilot/commit/92f94859cb044b3ed04aa94c17a9c3964d679597) feat: 为 clean 命令增加 Plan-and-Apply 两阶段进度与优雅中断 — `xxnjdlys/BugPilot` · 2027-01-01
+- [`bcf0aa4`](https://github.com/xxnjdlys/BugPilot/commit/bcf0aa4ddbf45f45891a24aecb2b24ed9fe09127) fix: 支持打包 Vite 清单引用的 WebP 头像 — `xxnjdlys/BugPilot` · 2027-01-01
 
 ## ⭐ 最近 Star
 
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  ⚡ Auto-updated by GitHub Actions | Last sync: 2027-01-01 23:18:34 UTC
+  ⚡ Auto-updated by GitHub Actions | Last sync: 2027-01-02 05:07:56 UTC
 </p>
